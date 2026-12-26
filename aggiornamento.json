@@ -3,7 +3,7 @@
  "url": "https://raw.githubusercontent.com/claudioph98/lumvia--aggiornamenti/main/Lumvia.dmg",
  "sha256": "d75d965b2845bf1e4cf35c740c192fa9c5b7b4cff6481db627607ff53532a555",
  "size": 83607032,
- "notes": "Sviluppo: quando incolli le regolazioni, si sincronizzano anche le foto simili\nSviluppo: nuova sezione Ritaglio e raddrizza sopra la LUT, con i punti sulla foto come in Lightroom e raddrizzamento automatico\nSviluppo: bilanciamento del bianco con il contagocce (tasto W)\nImpostazioni: intensità della LUT, applicata a tutte le foto\nProfilo di sviluppo: contrasto, saturazione e gli altri cursori che non usi in Lightroom non vengono più modificati",
+ "notes": "Ritaglio e raddrizza: nuovo pannello con maniglie di ritaglio sull'immagine, strumento Raddrizza e raddrizzamento automatico\nBilanciamento del bianco con contagocce (tasto W)\nSincronizzazione delle foto simili estesa anche all'incolla delle regolazioni\nIntensità della LUT configurabile dalle Impostazioni e applicabile a tutte le foto\nProfilo di sviluppo: i parametri non utilizzati in Lightroom, come contrasto e saturazione, non vengono più modificati\nSelezione: cornice di stato sull'immagine (verde per le approvate, rossa per le scartate) e funzione Rifai la selezione\nSalvataggio del progetto in formato .lumvia nella cartella delle foto",
  "date": "2026-12-26",
- "sig": "0G_jPMA5ffKAxReaSJATL9QKBXnvLURhioBtN0MssY7N9iYc8H2RMxHOC8iRToKKW6frrNWgXGDPfe-Ii6AMcQ"
+ "sig": "_9r8j1jsXYCn1RfulNdlRvUKSr2ePmYRq8iulKyIx-hpRUg3CkSGr2evL7bzXSVPqFggNsZPHH2erVS4fCFmfQ"
 }
